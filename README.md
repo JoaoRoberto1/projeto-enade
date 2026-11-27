@@ -9,7 +9,7 @@ A P2 evolui a base da P1 com SRS, casos de uso detalhados, revisão de consistê
 
 | Entrega | Acesso |
 |---|---|
-| SRS 3.0, com 20 RF, 14 RNF, 12 regras e 14 casos de uso | [Markdown](docs/09-srs/SRS.md) · [PDF](entregaveis/SRS_P2_ENADE_v3.pdf) |
+| SRS 3.1, com 20 RF ativos, 14 RNF, 12 regras e 14 casos de uso | [Markdown](docs/09-srs/SRS.md) · [PDF](entregaveis/SRS_P2_ENADE_v3.pdf) |
 | Revisão e matriz de consistência | [Requisitos → casos → regras → telas → verificações](docs/10-consistencia/revisao-p2.md) |
 | UML atualizado | [Cinco diagramas, com fontes e imagens](docs/06-modelagem-uml/README.md) |
 | Wireframes | [Índice HTML](prototipo/wireframes.html) · [17 fontes SVG](prototipo/wireframes/) · [PDF](entregaveis/Wireframes_P2_ENADE.pdf) |
@@ -20,9 +20,15 @@ A P2 evolui a base da P1 com SRS, casos de uso detalhados, revisão de consistê
 
 **Acesso do avaliador:** o protótipo está público e pode ser aberto por qualquer pessoa com o link. O acesso foi liberado em 19/11/2026, conforme o [registro de publicação](evidencias/p2/publicacao.json).
 
-Para executar localmente: `python -m http.server 8765 --directory prototipo` e abrir `http://localhost:8765`. As quatro contas de demonstração aparecem na tela de entrada. Nenhuma credencial real deve ser utilizada.
+Para executar localmente: `python -m http.server 8765 --directory prototipo` e abrir `http://localhost:8765`. As três opções de perfil de demonstração aparecem na tela de entrada. Nenhuma credencial real deve ser utilizada.
 
 Verificação documental: `python ferramentas/validar-p2.py`. Reprodução dos testes de navegação: [instruções](evidencias/p2/README.md). As fontes P1 continuam preservadas; a SRS é a especificação consolidada para a P2.
+
+## Revisão após feedback — 27/11/2026
+
+O perfil **Coordenador Administrador** reúne gestão e coordenação. Ele e o **Professor** acompanham alunos dos cursos autorizados, consultam simulados fictícios e registram feedback individual. O aluno encontra a orientação em seu resultado e em Meu desempenho. Moderação foi retirada. Simulados usam **Disciplina**, sem Componente; simulado e perfil oferecem somente **Análise e Desenvolvimento de Sistemas**, **Ciência da Computação** e **Engenharia da Computação**.
+
+SRS, UML, wireframes, PDFs e evidências acompanham esta revisão. Os 20 cenários de verificação incluem os ajustes e a migração dos dados locais anteriores. As datas históricas da M2 e de suas issues permanecem preservadas.
 
 ## Base histórica — P1 / M1
 

@@ -4,7 +4,7 @@
     "titulo": "Acesso",
     "rota": "login",
     "casos": "UC-001",
-    "conteudo": "E-mail, senha demonstrativa, entrada e atalhos dos quatro perfis."
+    "conteudo": "E-mail, senha demonstrativa, entrada e atalhos dos três perfis."
   },
   {
     "id": "T02",
@@ -39,7 +39,7 @@
     "titulo": "Configurar simulado",
     "rota": "configurar",
     "casos": "UC-005",
-    "conteudo": "Filtros, quantidade, duração e confirmação de início."
+    "conteudo": "Disciplina (cadeira), curso de tecnologia, ano, quantidade e duração; sem componente."
   },
   {
     "id": "T07",
@@ -52,15 +52,15 @@
     "id": "T08",
     "titulo": "Resultado",
     "rota": "resultado",
-    "casos": "UC-004, UC-005",
-    "conteudo": "Acertos, erros, omissões e comentários por questão."
+    "casos": "UC-004, UC-005, UC-015",
+    "conteudo": "Acertos, erros, omissões e comentários por questão. Orientações recebidas do revisor."
   },
   {
     "id": "T09",
     "titulo": "Meu desempenho",
     "rota": "desempenho",
-    "casos": "UC-006",
-    "conteudo": "Histórico, gráfico por área e tabela textual."
+    "casos": "UC-006, UC-015",
+    "conteudo": "Histórico, gráfico por disciplina e tabela textual. Orientações recebidas do revisor."
   },
   {
     "id": "T10",
@@ -74,7 +74,7 @@
     "titulo": "Meu perfil",
     "rota": "perfil",
     "casos": "UC-014",
-    "conteudo": "Nome editável, curso opcional e identificação de campos restritos."
+    "conteudo": "Nome, curso de interesse limitado aos três cursos de tecnologia e campos restritos; vínculo acadêmico preservado."
   },
   {
     "id": "T12",
@@ -94,8 +94,8 @@
     "id": "T14",
     "titulo": "Revisão pedagógica",
     "rota": "revisao",
-    "casos": "UC-008, UC-004",
-    "conteudo": "Conferir gabarito; aprovar versão ou solicitar ajustes."
+    "casos": "UC-008, UC-004, UC-015",
+    "conteudo": "Duas abas: alunos dos cursos autorizados com resumo dos simulados; revisão de questões para aprovar ou solicitar ajustes."
   },
   {
     "id": "T15",
@@ -109,13 +109,13 @@
     "titulo": "Contas e permissões",
     "rota": "usuarios",
     "casos": "UC-012",
-    "conteudo": "Papéis, conta ativa e justificativa; proteção do último administrador."
+    "conteudo": "Papéis, conta ativa e justificativa; proteção do último Coordenador Administrador."
   },
   {
-    "id": "T17",
-    "titulo": "Moderação",
-    "rota": "moderacao",
-    "casos": "UC-011",
-    "conteudo": "Comentários, motivo obrigatório e ação de ocultação."
+    "id": "T18",
+    "titulo": "Resultados e feedback do aluno",
+    "rota": "acompanhamento/u-student",
+    "casos": "UC-015",
+    "conteudo": "Selecionar simulado encerrado; consultar acertos, erros, omissões e disciplinas; enviar feedback e consultar histórico com autoria/data."
   }
 ]

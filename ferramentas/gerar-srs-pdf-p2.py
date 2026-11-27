@@ -55,7 +55,7 @@ wide_width, wide_height = landscape(A3)
 
 class Report(BaseDocTemplate):
     def __init__(self, path):
-        super().__init__(path, pagesize=A4, leftMargin=44, rightMargin=44, topMargin=48, bottomMargin=52, title='Sistema de Apoio ao ENADE — P2 / M2 — versão 3.0', author='João Roberto de Oliveira Felix; Vinicius Lisboa de Albuquerque')
+        super().__init__(path, pagesize=A4, leftMargin=44, rightMargin=44, topMargin=48, bottomMargin=52, title='Sistema de Apoio ao ENADE — P2 / M2 — versão 3.1', author='João Roberto de Oliveira Felix; Vinicius Lisboa de Albuquerque')
         self.addPageTemplates(PageTemplate(id='normal', frames=Frame(44,52,usable_w,usable_h,id='body',leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0), onPage=self.decorate))
         self.addPageTemplates(PageTemplate(id='wide', pagesize=landscape(A3), frames=Frame(44,52,wide_width-88,wide_height-100,id='widebody',leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0), onPage=self.decorate))
     def decorate(self, canvas, doc):
@@ -67,7 +67,7 @@ class Report(BaseDocTemplate):
         canvas.setFillColor(colors.HexColor('#52616b'))
         page_width, page_height = canvas._pagesize
         canvas.drawString(44, page_height-28, 'UNIFOR  |  Requisitos e Modelagem de Sistemas  |  P2 / M2')
-        canvas.drawString(44, 28, 'Versão 3.0 • 19/11/2026 • Propostas para validação')
+        canvas.drawString(44, 28, 'Versão 3.1 • 27/11/2026 • Propostas para validação')
         canvas.drawRightString(page_width-44, 28, str(doc.page))
         canvas.restoreState()
     def draw_cover(self, canvas):
@@ -131,7 +131,7 @@ class Report(BaseDocTemplate):
         canvas.line(54, 171, width-54, 171)
         canvas.setFillColor(colors.HexColor('#54706C'))
         canvas.setFont('Doc', 9)
-        canvas.drawString(54, 145, 'Versão 3.0  •  19 de novembro de 2026')
+        canvas.drawString(54, 145, 'Versão 3.1  •  27 de novembro de 2026')
         canvas.drawString(54, 128, 'Documentação acadêmica — proposta para validação')
         canvas.setFillColor(colors.HexColor('#246C68'))
         canvas.setFont('Doc', 9)

@@ -28,3 +28,7 @@ Os testes automatizados não são entrevistas nem comprovação de todas as meta
 ## Versionamento e conclusão das tarefas
 
 Entrega publicada na branch `feat/m2-srs-prototipo`, commit `d4f250d`. As oito issues (#14 a #21) foram fechadas com links para os artefatos e verificações. O registro JSON preserva datas e estados retornados pela API. O protótipo está público por link; o envio no AVA permanece pendente.
+
+## Revisão posterior à sprint — 27/11/2026
+
+Feedback docente relatado pelo grupo motivou SRS 3.1, perfil Coordenador Administrador, revisão de alunos com feedback por simulado e catálogo restrito a cursos de tecnologia. Moderação foi retirada; Disciplina substitui Área e Componente foi removido. São 20 RF ativos e 14 UC ativos, com IDs retirados preservados no histórico. A revisão atualiza protótipo, UML, wireframes, PDFs e testes. Não altera retroativamente as conclusões da M2 registradas acima.

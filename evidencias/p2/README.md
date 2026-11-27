@@ -1,8 +1,8 @@
 # Evidências técnicas — P2
 
-Registros de execução técnica em ambiente local, preparados em 19/11/2026. Não são evidências de entrevistas ou aprovação de usuários.
+Registros de execução técnica em ambiente local, atualizados em 27/11/2026 após o feedback docente. Não são evidências de entrevistas ou aprovação de usuários.
 
-- [Verificação do protótipo](verificacao-prototipo.json): navegador, cenários executados, resultado e capturas.
+- [Verificação do protótipo](verificacao-prototipo.json): navegador, 20 cenários executados, resultado e capturas.
 - [Verificação documental](verificacao-documental.json): contagens e referências locais.
 - [Capturas de tela](prints/): imagens geradas nos cenários reais do protótipo.
 

@@ -30,8 +30,8 @@ y=p('<b>João Roberto de Oliveira Felix</b><br/><b>Vinicius Lisboa de Albuquerqu
 y=p('<b>Sprint:</b> 02/11 a 22/11/2026<br/><b>Prazo no AVA:</b> 23/11/2026 às 00h00 — America/Sao_Paulo',y,10.5)
 y=p('<b>Protótipo navegável</b><br/><link href="'+info['url']+'" color="#176b64">'+info['url']+'</link>',y,10.5)
 y=p('<b>Repositório — entrega P2</b><br/><link href="'+info['github_p2']+'" color="#176b64">'+info['github_p2']+'</link>',y,10.5)
-y=p('<b>O que acompanha a entrega</b><br/>SRS 3.0 com 14 casos de uso; revisão de consistência; cinco diagramas UML; 17 wireframes; protótipo navegável com quatro perfis; capturas e verificações técnicas; tarefas vinculadas ao Milestone M2.',y)
-y=p('<b>Como explorar</b><br/>Abrir o protótipo e escolher Estudante. Consultar questões, iniciar um simulado, salvar respostas e finalizar para ver o resultado. Os outros perfis permitem explorar revisão de conteúdo, administração e indicadores fictícios.',y,10.5)
+y=p('<b>O que acompanha a entrega</b><br/>SRS 3.1 com 14 casos de uso; revisão de consistência; cinco diagramas UML; 17 wireframes; protótipo navegável com três perfis; capturas e verificações técnicas; tarefas vinculadas ao Milestone M2.',y)
+y=p('<b>Como explorar</b><br/>Abrir o protótipo e escolher Estudante. Consultar questões, iniciar um simulado, salvar respostas e finalizar para ver o resultado. Os outros perfis permitem explorar acompanhamento dos alunos, feedbacks, revisão de questões, gestão e indicadores fictícios.',y,10.5)
 access='Acesso público por link.' if info.get('acesso')=='publico' else 'Acesso privado: liberar o acesso do avaliador antes de enviar este link no AVA.'
 y=p('<b>Acesso:</b> '+access+'<br/><b>Natureza:</b> protótipo acadêmico com dados fictícios; validação com usuários e envio no AVA dependem de execução real pelo grupo.',y,9.5)
-label(50,34,'Versão de entrega · 19/11/2026',8,color=colors.HexColor('#526A74'));c.save();print(out)
+label(50,34,'Revisão após feedback · 27/11/2026',8,color=colors.HexColor('#526A74'));c.save();print(out)

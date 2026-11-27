@@ -1,6 +1,6 @@
-# Modelagem UML inicial
+# Modelagem UML — P2 e revisão pós-feedback
 
-Três modelos conceituais, versão 2.0 de 04/11/2026. A arquitetura e os papéis são propostos, sem implementação ou implantação.
+Cinco modelos conceituais acompanham a SRS atual. A base da P1 continha três modelos; a P2 acrescentou estados e sequência. A revisão de 27/11/2026 atualiza os atores e o acompanhamento pedagógico. A arquitetura de produção permanece proposta; o protótipo é uma demonstração estática.
 
 | Modelo | Explicação e rastreabilidade | Fonte | SVG | PNG |
 |---|---|---|---|---|
@@ -29,3 +29,7 @@ A SRS 3.0 detalha os mesmos 14 casos de uso e preserva os quatro papéis concret
 - [SRS](../09-srs/SRS.md) e [revisão de consistência](../10-consistencia/revisao-p2.md).
 
 São cinco diagramas na P2. A base histórica de três diagramas da P1 pode ser consultada no commit e810ffd. O protótipo não demonstra garantias de servidor, rede ou banco de dados.
+
+## Revisão 3.1 — 27/11/2026
+
+Casos de uso agora mostram três papéis, incluindo **Coordenador Administrador**, e UC-015 para acompanhamento e feedback. UC-011 foi retirado. Componentes incluem acompanhamento pedagógico e retiram moderação. O registro da evolução inicial acima é histórico.

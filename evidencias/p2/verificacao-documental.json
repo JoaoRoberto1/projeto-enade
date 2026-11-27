@@ -1,5 +1,5 @@
 {
-  "data_contexto": "2026-11-19",
+  "data_contexto": "2026-11-27",
   "escopo": "Integridade documental e registros técnicos; não validação com stakeholders.",
   "resultado": "PASS",
   "verificacoes": [
@@ -89,11 +89,6 @@
       "detalhes": ""
     },
     {
-      "verificacao": "UC-011 completo",
-      "resultado": "PASS",
-      "detalhes": ""
-    },
-    {
       "verificacao": "UC-012 completo",
       "resultado": "PASS",
       "detalhes": ""
@@ -105,6 +100,11 @@
     },
     {
       "verificacao": "UC-014 completo",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "UC-015 completo",
       "resultado": "PASS",
       "detalhes": ""
     },
@@ -134,12 +134,12 @@
       "detalhes": ""
     },
     {
-      "verificacao": "Quatro atores concretos",
+      "verificacao": "Três atores concretos e perfil unificado",
       "resultado": "PASS",
       "detalhes": ""
     },
     {
-      "verificacao": "14 cenários do protótipo aprovados",
+      "verificacao": "20 cenários do protótipo aprovados",
       "resultado": "PASS",
       "detalhes": ""
     },

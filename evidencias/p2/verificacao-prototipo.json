@@ -1,7 +1,7 @@
 {
-  "data_contexto": "2026-11-19",
+  "data_contexto": "2026-11-27",
   "ambiente": {
-    "browser": "157.0.8103.79",
+    "browser": "158.0.8127.89",
     "viewport": "1440x1000; móvel 390x844",
     "natureza": "Verificação automatizada do protótipo local; não validação com usuários nem teste de produção"
   },
@@ -48,12 +48,12 @@
     },
     {
       "id": "PT-09",
-      "titulo": "Revisão separada de publicação e invalidação após edição",
+      "titulo": "Revisão e publicação com invalidação após edição",
       "resultado": "PASS"
     },
     {
       "id": "PT-10",
-      "titulo": "Moderação com motivo e último administrador protegido",
+      "titulo": "Moderação removida e último Coordenador Administrador protegido",
       "resultado": "PASS"
     },
     {
@@ -75,6 +75,36 @@
       "id": "PT-14",
       "titulo": "Wireframes acessíveis e PDF de baixa fidelidade",
       "resultado": "PASS"
+    },
+    {
+      "id": "PT-15",
+      "titulo": "Professor acompanha somente alunos do curso e registra feedback por simulado",
+      "resultado": "PASS"
+    },
+    {
+      "id": "PT-16",
+      "titulo": "Aluno consulta orientações próprias sem acessar revisão de terceiros",
+      "resultado": "PASS"
+    },
+    {
+      "id": "PT-17",
+      "titulo": "Perfil unificado tem os mesmos fluxos pedagógicos e filtra cursos",
+      "resultado": "PASS"
+    },
+    {
+      "id": "PT-18",
+      "titulo": "Cursos de tecnologia, disciplina e ausência de componente em simulado e perfil",
+      "resultado": "PASS"
+    },
+    {
+      "id": "PT-19",
+      "titulo": "Migração preserva tentativas antigas e unifica papéis",
+      "resultado": "PASS"
+    },
+    {
+      "id": "PT-20",
+      "titulo": "Revisão responsiva, três perfis e feedback renderizado como texto",
+      "resultado": "PASS"
     }
   ],
   "prints": [
@@ -91,12 +121,16 @@
     "prints/T11-perfil.png",
     "prints/T12-gestao.png",
     "prints/T13-rascunho.png",
-    "prints/T14-revisao.png",
-    "prints/T17-moderacao.png",
+    "prints/T14-revisao-questoes.png",
     "prints/T16-permissoes.png",
     "prints/T15-indicadores-bloqueados.png",
     "prints/T15-indicadores-exemplo.png",
-    "prints/mobile-banco.png"
+    "prints/mobile-banco.png",
+    "prints/T14-acompanhamento-alunos.png",
+    "prints/T18-resultados-feedback.png",
+    "prints/T09-desempenho-feedback.png",
+    "prints/mobile-revisao.png",
+    "prints/mobile-feedback.png"
   ],
   "resultado": "PASS",
   "erros_javascript": []

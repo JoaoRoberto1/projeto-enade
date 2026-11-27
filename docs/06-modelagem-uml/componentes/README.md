@@ -14,7 +14,8 @@ Dependências tracejadas apontam do consumidor para o componente utilizado. O mo
 | Simulados | Prática individual, seleção, respostas, prazo e encerramento | RF-004, RF-006, RF-007, RF-020; RNF-009 |
 | Correção e gabaritos | Revisão de comentários, consulta de feedback e apuração de resultados | RF-005, RF-008, RF-014 |
 | Estatísticas | Histórico e indicadores pessoais/agregados a partir de resultados encerrados | RF-009, RF-010, RF-015 |
-| Fórum | Discussões e moderação, respeitando bloqueio durante tentativa | RF-011, RF-012; RN-006, RN-008 |
+| Fórum | Discussões por questão, respeitando bloqueio durante tentativa | RF-011; RN-006, RN-008 |
+| Acompanhamento pedagógico | Consultar alunos autorizados, resultados e registrar orientações por simulado | RF-021; RN-005, RN-009, RN-012 |
 | Persistência de dados | Armazenar contas, versões, tentativas, resultados, comentários e registros administrativos | RNF-007, RNF-008, RNF-014 |
 
 Questões, Simulados, Correção, Estatísticas e Fórum consultam Autenticação para autorização. Simulados usa Questões para fixar versões e Correção ao encerrar. Estatísticas recebe resultados por Correção; o acesso ao histórico passa por esse serviço, sem introduzir dependência reversa. Fórum consulta Simulados para impedir a discussão das questões durante uma tentativa ativa. Correção consulta a versão da questão, e não uma cópia mutável do gabarito corrente.
@@ -26,3 +27,7 @@ O diagrama reduz detalhes internos de persistência para manter legibilidade. A 
 ## Revisão P2 / M2
 
 Versão revisada em 19/11/2026. Consulte a [SRS 3.0](../../09-srs/SRS.md) para os fluxos detalhados e o [relatório de consistência](../../10-consistencia/revisao-p2.md) para a ligação com as telas. O desenho da aplicação-alvo não representa backend ou banco implementado pelo protótipo.
+
+## Revisão de 27/11/2026
+
+O componente de acompanhamento pedagógico (RF-021) consulta resultados encerrados e valida o curso autorizado antes de registrar feedback. Moderação foi retirada. A funcionalidade é simulada com dados locais no protótipo.

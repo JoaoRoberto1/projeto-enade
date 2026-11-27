@@ -1,12 +1,13 @@
 # Especificação de Requisitos de Software — Sistema de Apoio ao ENADE
 
-**SRS · versão 3.0 · P2 / M2 · 19/11/2026**<br/>
+**SRS · versão 3.1 · Revisão pós-feedback · 27/11/2026**<br/>
 **Autores:** João Roberto de Oliveira Felix e Vinicius Lisboa de Albuquerque<br/>
 **Disciplina:** Requisitos e Modelagem de Sistemas — Universidade de Fortaleza (Unifor)
 
 | Controle | Registro |
 |---|---|
 | Base | P1, versão documental 2.0, commit e810ffd |
+| Revisão 3.1 | Feedback do professor relatado pelo grupo em 27/11/2026; ajustes posteriores à Sprint 2 |
 | Evolução P2 | Estrutura SRS, 14 casos de uso detalhados, revisão UML e protótipo navegável |
 | Sprint acadêmica | M2: 02/11 a 22/11/2026 |
 | Preparação registrada | 19/11/2026; não se afirma trabalho executado retroativamente |
@@ -68,7 +69,7 @@ O protótipo é um artefato de avaliação da interação. O armazenamento local
 1. Localizar questões publicadas por classificação e texto, com origem identificada.
 2. Praticar individualmente ou configurar e executar simulados com prazo.
 3. Receber correção objetiva, comentários e indicadores pessoais.
-4. Discutir questões fora da tentativa ativa e moderar com justificativa.
+4. Discutir questões fora da tentativa ativa e receber orientação individual sobre simulados encerrados.
 5. Preparar, revisar, publicar e versionar conteúdo.
 6. Administrar contas e oferecer agregados somente no escopo autorizado.
 
@@ -77,9 +78,8 @@ O protótipo é um artefato de avaliação da interação. O armazenamento local
 | Perfil | Capacidades | Restrições essenciais |
 |---|---|---|
 | Estudante | Praticar, simular, consultar resultados próprios e discutir | Não publica questões nem acessa resultados alheios |
-| Professor | Consultar, discutir e revisar conteúdo autorizado | Não acessa resultados individuais por ser professor |
-| Coordenador | Consultar agregados do curso autorizado | Sem nomes, com supressão de grupos pequenos |
-| Administrador | Gerenciar catálogo, contas e moderação | Não aprova revisão pedagógica sem papel Professor |
+| Professor | Consultar, discutir, revisar questões e orientar alunos dos cursos autorizados | Acesso individual limitado ao vínculo de curso e a simulados encerrados |
+| Coordenador Administrador | Reunir gestão de catálogo e contas, indicadores e os mesmos fluxos de revisão/feedback do Professor | Resultados individuais na revisão pedagógica; indicadores agregados seguem supressão e escopo |
 
 Uma conta pode ter mais de um papel somente por concessão administrativa explícita. O cadastro aberto concede apenas Estudante. A equipe de análise e a instituição são stakeholders, mas não acrescentam papéis de acesso ao produto.
 
@@ -88,9 +88,13 @@ Uma conta pode ter mais de um papel somente por concessão administrativa explí
 - Questões do recorte são objetivas, com uma alternativa correta e pesos unitários.
 - Fonte e revisão da versão são necessárias para publicação.
 - O prazo da aplicação real é decidido no servidor; encerramento não permite reabertura.
-- Política de moderação, retenção, acesso institucional e adaptações de tempo dependem de aprovação.
+- Retenção, acesso institucional e adaptações de tempo dependem de aprovação.
 - Não há pesquisa de campo concluída nem aceite dos stakeholders disponível nesta entrega.
 - Os conteúdos do protótipo são autorais didáticos, explicitamente separados de provas oficiais.
+
+- Cursos disponíveis: **Análise e Desenvolvimento de Sistemas**, **Ciência da Computação** e **Engenharia da Computação**. O campo Componente foi retirado; a classificação curricular usa Disciplina (cadeira).
+- A demonstração contém seis alunos fictícios, dois por curso, com duas tentativas encerradas por aluno. Professor Lucas acompanha ADS; Coordenador Administrador acompanha os três cursos.
+- O curso de interesse editável do aluno é separado do vínculo acadêmico usado na revisão. Alterá-lo não muda o escopo de acesso do professor.
 
 ### 2.5 Premissas e dependências
 
@@ -98,9 +102,9 @@ O produto depende de conectividade, catálogo elegível, revisão pedagógica e 
 
 ### 2.6 Adiamentos e decisões de demonstração
 
-O protótipo cobre visualmente os quatro perfis e os 14 casos, com simplificações registradas. O formulário limita a duração a 1–180 minutos e a quantidade a 100 itens por conveniência da demonstração; o SRS exige valores positivos e disponibilidade, sem declarar esses máximos como política aprovada. O catálogo inicial contém nove questões publicadas e um rascunho, com quatro alternativas por item. A seleção é determinística, pois aleatoriedade não é requisito da P1.
+O protótipo cobre visualmente os três perfis e os 14 casos, com simplificações registradas. O formulário limita a duração a 1–180 minutos e a quantidade a 100 itens por conveniência da demonstração; o SRS exige valores positivos e disponibilidade, sem declarar esses máximos como política aprovada. O catálogo inicial contém 27 questões publicadas e três rascunhos (nove publicadas e um rascunho por curso), com quatro alternativas por item. A seleção é determinística, pois aleatoriedade não é requisito da P1.
 
-O painel do coordenador inicia bloqueado. Há um exemplo fictício com curso/período fixos e limiar ilustrativo de 10 estudantes. Seleção real de período, autorização institucional e supressão segura exigem implementação futura. As senhas demonstrativas não são armazenadas; a simulação não coleta credenciais reais.
+O painel de indicadores do Coordenador Administrador inicia bloqueado. Há um exemplo fictício com curso/período fixos e limiar ilustrativo de 10 estudantes. Seleção real de período, autorização institucional e supressão segura exigem implementação futura. As senhas demonstrativas não são armazenadas; a simulação não coleta credenciais reais.
 
 ## 3. Requisitos específicos
 
@@ -110,7 +114,7 @@ O painel do coordenador inicia bloqueado. Há um exemplo fictício com curso/per
 
 Todas as telas devem ter rótulos claros, ações identificáveis, estado vazio quando aplicável, indicação de erros e confirmação de ações irreversíveis. As telas de respostas devem distinguir seleção de alternativa e confirmação de gravação. Resultados devem trazer valores textuais além de gráficos e cores. A navegação deve funcionar com teclado e em largura móvel; o protótipo é insumo para avaliação, sem declaração de conformidade WCAG.
 
-O [catálogo de telas](../11-prototipos/README.md) identifica T01–T17 e seus casos de uso. [Wireframes](../../prototipo/wireframes.html) e capturas documentam composição e navegação.
+O [catálogo de telas](../11-prototipos/README.md) identifica T01–T16 e T18 (T17 retirada) e seus casos de uso. [Wireframes](../../prototipo/wireframes.html) e capturas documentam composição e navegação.
 
 #### 3.1.2 Interfaces de hardware, software e comunicação
 
@@ -139,7 +143,7 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 #### RF-002 — Autenticar e encerrar sessão
 
 - **Descrição:** Autenticar uma conta ativa por credenciais e permitir encerrar a sessão atual.
-- **Ator:** Estudante, Professor, Coordenador, Administrador.
+- **Ator:** Estudante, Professor, Coordenador Administrador.
 - **Pré-condições:** Conta previamente cadastrada e ativa para entrar; sessão válida para sair.
 - **Fluxo principal/comportamento:** Receber credenciais; validar conta; iniciar sessão associada aos papéis autorizados; ao sair, invalidar a sessão atual.
 - **Pós-condições:** Sessão válida para a conta autenticada ou acesso negado; após saída, sessão inutilizável.
@@ -152,7 +156,7 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 
 #### RF-003 — Consultar e filtrar banco de questões
 
-- **Descrição:** Listar questões publicadas e permitir filtros por ano, curso, área e componente, combinados por interseção.
+- **Descrição:** Listar questões publicadas e permitir filtros por ano, curso e disciplina (cadeira), combinados por interseção.
 - **Ator:** Estudante, Professor.
 - **Pré-condições:** Usuário autenticado; catálogo disponível, podendo estar vazio.
 - **Fluxo principal/comportamento:** Exibir catálogo; escolher valores dos filtros; retornar somente itens publicados que atendam a todos os filtros escolhidos; abrir o enunciado selecionado.
@@ -180,8 +184,8 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 
 #### RF-005 — Consultar gabarito comentado
 
-- **Descrição:** Exibir alternativa correta, explicação pedagógica e referência da versão correspondente à tentativa; professor revisor acessa também o contexto editorial autorizado.
-- **Ator:** Estudante, Professor.
+- **Descrição:** Exibir alternativa correta, explicação pedagógica e referência da versão correspondente à tentativa; revisor autorizado acessa também o contexto editorial.
+- **Ator:** Estudante, Professor, Coordenador Administrador.
 - **Pré-condições:** Estudante com tentativa individual respondida ou simulado encerrado; ou professor autorizado para revisão.
 - **Fluxo principal/comportamento:** Verificar contexto e autorização; recuperar gabarito e comentário da versão; apresentar explicação e origem.
 - **Pós-condições:** Devolutiva exibida sem modificar a resposta ou pontuação registrada.
@@ -248,15 +252,15 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 - **Regras relacionadas:** RN-009, RN-010.
 - **Rastreabilidade:** N-004; UC-006.
 
-#### RF-010 — Visualizar estatísticas pessoais por área
+#### RF-010 — Visualizar estatísticas pessoais por disciplina
 
-- **Descrição:** Apresentar gráficos e tabela textual de desempenho por área a partir dos simulados encerrados do estudante.
+- **Descrição:** Apresentar gráficos e tabela textual de desempenho por disciplina a partir dos simulados encerrados do estudante.
 - **Ator:** Estudante.
 - **Pré-condições:** Estudante autenticado; histórico pode estar vazio.
-- **Fluxo principal/comportamento:** Agrupar itens de simulados encerrados por área da versão usada; somar acertos e total de itens; calcular taxa ponderada; exibir gráfico, legenda, contagens e tabela.
+- **Fluxo principal/comportamento:** Agrupar itens de simulados encerrados por disciplina da versão usada; somar acertos e total de itens; calcular taxa ponderada; exibir gráfico, legenda, contagens e tabela.
 - **Pós-condições:** Indicadores exibidos com população e período identificados; nenhuma comparação pública individual.
 - **Prioridade:** Must Have.
-- **Critérios de aceitação:** Área com 3 acertos em 5 itens mostra 60%; ao agregar tentativas usar soma dos acertos dividida pela soma dos itens, sem média simples de percentuais; área sem itens mostra “sem dados”; tentativas abertas e práticas individuais ficam fora do cálculo proposto.
+- **Critérios de aceitação:** Disciplina com 3 acertos em 5 itens mostra 60%; ao agregar tentativas usar soma dos acertos dividida pela soma dos itens, sem média simples de percentuais; disciplina sem itens mostra “sem dados”; tentativas abertas e práticas individuais ficam fora do cálculo proposto.
 - **Fonte/fundamento:** F01 p. 4; cálculo e população considerados propostos.
 - **Estado de validação:** Proposto — não validado; capacidade com base documental quando indicada na fonte.
 - **Regras relacionadas:** RN-005, RN-009, RN-010.
@@ -276,25 +280,13 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 - **Regras relacionadas:** RN-006, RN-008, RN-012.
 - **Rastreabilidade:** N-005; UC-007.
 
-#### RF-012 — Moderar discussões
 
-- **Descrição:** Ocultar comentário com justificativa e registrar a ação administrativa.
-- **Ator:** Administrador.
-- **Pré-condições:** Administrador autenticado e autorizado; comentário existente.
-- **Fluxo principal/comportamento:** Selecionar comentário; informar motivo conforme política aprovada; confirmar ocultação; registrar autor da ação, momento e motivo.
-- **Pós-condições:** Comentário invisível no fórum comum; registro preservado para revisão autorizada.
-- **Prioridade:** Should Have.
-- **Critérios de aceitação:** Motivo em branco impede ocultação; usuário não administrador não executa a ação; a mesma ocultação não multiplica eventos de mudança; conteúdo oculto fica inacessível aos leitores comuns também por acesso direto.
-- **Fonte/fundamento:** F03 RF-12; proposta de governança do fórum.
-- **Estado de validação:** Proposto — não validado; capacidade com base documental quando indicada na fonte.
-- **Regras relacionadas:** RN-008, RN-012.
-- **Rastreabilidade:** N-005; UC-011.
 
 #### RF-013 — Administrar questões
 
 - **Descrição:** Cadastrar rascunhos, editar conteúdo, publicar versões revisadas e arquivar questões.
-- **Ator:** Administrador.
-- **Pré-condições:** Administrador autorizado; classificações e origem informadas para publicação.
+- **Ator:** Coordenador Administrador.
+- **Pré-condições:** Coordenador Administrador autorizado; classificações e origem informadas para publicação.
 - **Fluxo principal/comportamento:** Criar ou editar rascunho; registrar enunciado, alternativas, classificação e fonte; vincular revisão de gabarito; publicar versão elegível; arquivar quando necessário.
 - **Pós-condições:** Versão publicada disponível para novas consultas ou arquivada sem destruir referências históricas.
 - **Prioridade:** Must Have.
@@ -306,23 +298,23 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 
 #### RF-014 — Revisar gabaritos e comentários pedagógicos
 
-- **Descrição:** Permitir que professor autorizado revise a alternativa correta e a explicação; permitir ao administrador manter o rascunho e publicar após revisão.
-- **Ator:** Professor, Administrador.
-- **Pré-condições:** Questão em rascunho; conta com permissão editorial correspondente.
-- **Fluxo principal/comportamento:** Administrador prepara gabarito/comentário; professor registra revisão aprovada ou ajustes; sistema vincula revisor, data e versão; administrador publica via RF-013 quando elegível.
-- **Pós-condições:** Revisão rastreável para a versão; qualquer alteração de conteúdo invalida a aprovação dessa nova versão.
+- **Descrição:** Professor e Coordenador Administrador podem aprovar ou solicitar ajustes em gabaritos e explicações dos cursos autorizados, pela mesma interface.
+- **Ator:** Professor, Coordenador Administrador.
+- **Pré-condições:** Questão em rascunho; conta com permissão editorial e curso autorizado.
+- **Fluxo principal/comportamento:** Abrir Revisão pedagógica, aba Revisão de questões; conferir conteúdo; aprovar a versão ou solicitar ajustes com observação; registrar autor, data e versão. Publicar exige a ação específica de RF-013.
+- **Pós-condições:** Revisão rastreável; edição posterior invalida a aprovação da nova versão.
 - **Prioridade:** Must Have.
-- **Critérios de aceitação:** Administrador sem papel de professor não simula aprovação pedagógica; gabarito sem explicação não é aprovável; edição após revisão exige nova revisão; tentativas antigas mantêm o gabarito fixado.
-- **Fonte/fundamento:** F03 RF-14; apoio docente em F01 p. 7; fluxo editorial proposto.
-- **Estado de validação:** Proposto — não validado; capacidade com base documental quando indicada na fonte.
+- **Critérios de aceitação:** Ambos os perfis podem aprovar; professor não publica questões; curso fora do escopo não é revisável; solicitação de ajuste sem texto é recusada; versão sem explicação/origem não é aprovável; tentativas antigas mantêm suas versões.
+- **Fonte/fundamento:** F03 RF-14 e feedback docente relatado pelo grupo em 27/11/2026.
+- **Estado de validação:** Alteração solicitada pelo grupo a partir do feedback docente; aceite formal e validação com usuários pendentes.
 - **Regras relacionadas:** RN-001, RN-003, RN-010, RN-011, RN-012.
 - **Rastreabilidade:** N-007; UC-008.
 
 #### RF-015 — Consultar indicadores agregados do curso
 
-- **Descrição:** Consultar totais e taxas por área do curso sob sua autorização, sem nomes ou resultados individuais.
-- **Ator:** Coordenador.
-- **Pré-condições:** Coordenador autenticado; escopo institucional e limiar de grupo pequeno aprovados e configurados; caso contrário, recurso indisponível.
+- **Descrição:** Consultar totais e taxas por disciplina do curso sob sua autorização, sem nomes ou resultados individuais.
+- **Ator:** Coordenador Administrador.
+- **Pré-condições:** Coordenador Administrador autenticado; escopo institucional e limiar de grupo pequeno aprovados e configurados; caso contrário, recurso indisponível.
 - **Fluxo principal/comportamento:** Verificar curso autorizado; selecionar período; agregar simulados encerrados; suprimir grupos abaixo do limiar; exibir contagens e taxas sem identificação pessoal.
 - **Pós-condições:** Painel agregado exibido apenas dentro do escopo permitido.
 - **Prioridade:** Should Have.
@@ -335,8 +327,8 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 #### RF-016 — Administrar contas e papéis
 
 - **Descrição:** Atribuir e revogar papéis de contas existentes e ativar ou desativar acesso administrativo conforme autorização.
-- **Ator:** Administrador.
-- **Pré-condições:** Administrador autenticado; conta-alvo existente; concessão justificada.
+- **Ator:** Coordenador Administrador.
+- **Pré-condições:** Coordenador Administrador autenticado; conta-alvo existente; concessão justificada.
 - **Fluxo principal/comportamento:** Selecionar conta; consultar papéis atuais; confirmar mudança; verificar proteção do último administrador; registrar ação e aplicar permissões vigentes.
 - **Pós-condições:** Papéis atualizados e auditados; próximas operações obedecem à autorização atual.
 - **Prioridade:** Must Have.
@@ -363,9 +355,9 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 #### RF-018 — Exibir proveniência do conteúdo
 
 - **Descrição:** Apresentar fonte da questão e, quando o gabarito for liberado, responsabilidade e data da revisão do comentário.
-- **Ator:** Estudante, Professor.
+- **Ator:** Estudante, Professor, Coordenador Administrador.
 - **Pré-condições:** Questão publicada; acesso ao comentário condicionado à RN-006.
-- **Fluxo principal/comportamento:** Mostrar origem, ano, curso/área e identificação de material oficial ou autoral; junto ao comentário, mostrar atribuição do revisor segundo política de exposição aprovada.
+- **Fluxo principal/comportamento:** Mostrar origem, ano, curso/disciplina e identificação de material oficial ou autoral; junto ao comentário, mostrar atribuição do revisor segundo política de exposição aprovada.
 - **Pós-condições:** Usuário distingue origem da questão e autoria/revisão pedagógica.
 - **Prioridade:** Should Have.
 - **Critérios de aceitação:** Questão sem fonte não é publicável; material autoral não recebe identificação de prova oficial; origem aparece antes da resposta sem revelar gabarito; referência do comentário acompanha a versão exibida.
@@ -377,7 +369,7 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 #### RF-019 — Editar dados do próprio perfil
 
 - **Descrição:** Permitir editar o nome de exibição da própria conta; estudante também pode indicar curso de interesse sem obter novas permissões.
-- **Ator:** Estudante, Professor, Coordenador, Administrador.
+- **Ator:** Estudante, Professor, Coordenador Administrador.
 - **Pré-condições:** Usuário autenticado; perfil próprio.
 - **Fluxo principal/comportamento:** Abrir perfil; editar campos permitidos; validar nome não vazio; salvar; manter e-mail, papéis e autorizações fora desse fluxo.
 - **Pós-condições:** Preferências de exibição atualizadas; dados de tentativas e papéis preservados.
@@ -402,13 +394,27 @@ Os IDs, prioridades, fundamentos e condições da base P1 foram preservados. O e
 - **Regras relacionadas:** RN-001, RN-007, RN-010, RN-012.
 - **Rastreabilidade:** N-002; UC-005.
 
+#### RF-021 — Acompanhar alunos e registrar feedback de simulados
+
+- **Descrição:** Permitir que Professor e Coordenador Administrador consultem alunos dos cursos autorizados, seus simulados encerrados e registrem orientações individuais vinculadas ao resultado selecionado.
+- **Ator:** Professor, Coordenador Administrador; Estudante como destinatário.
+- **Pré-condições:** Revisor autenticado, aluno com vínculo no curso autorizado e simulado encerrado pertencente ao aluno.
+- **Fluxo principal/comportamento:** Filtrar curso; selecionar aluno; consultar histórico, acertos, erros, omissões e desempenho por disciplina; selecionar tentativa; escrever orientação; salvar autoria/data e disponibilizar ao aluno no resultado e em Meu desempenho.
+- **Pós-condições:** Feedback vinculado ao aluno e à tentativa, sem alterar respostas, gabarito ou nota.
+- **Prioridade:** Must Have.
+- **Critérios de aceitação:** Professor e Coordenador Administrador usam o mesmo fluxo; aluno fora do escopo e tentativa alheia/ativa são recusados inclusive por rota direta; texto vazio ou maior que 1500 caracteres é recusado; conteúdo é exibido como texto; após salvar e recarregar, autoria, data e orientação permanecem; o aluno vê somente suas próprias orientações; falha de armazenamento não confirma envio; ausência de resultados gera estado vazio.
+- **Fonte/fundamento:** Feedback do professor informado pelo grupo e autorizado em 27/11/2026.
+- **Estado de validação:** Solicitação incorporada ao protótipo; cenários técnicos não equivalem a teste com participantes reais.
+- **Regras relacionadas:** RN-005, RN-007, RN-009, RN-010, RN-012.
+- **Rastreabilidade:** N-004, N-007; UC-015; T14, T18, T08, T09.
+
 ### 3.3 Especificações dos casos de uso
 
 Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da simulação. A autenticação é pré-condição das operações restritas. Não se introduz include de login em todas as ações.
 
 #### UC-001 — Autenticar e encerrar sessão
 
-**Atores:** Todos os quatro perfis.<br/>
+**Atores:** Todos os três perfis.<br/>
 **Requisitos:** RF-002.<br/>
 **Regras:** RN-012.<br/>
 **Telas:** T01.<br/>
@@ -445,7 +451,7 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 **Fluxo principal**
 
 1. Sistema apresenta somente questões publicadas.
-2. Usuário define texto, ano, curso, área e componente.
+2. Usuário define texto, ano, curso e disciplina (cadeira).
 3. Sistema aplica interseção dos filtros e busca sem distinção de maiúsculas/minúsculas no enunciado.
 4. Sistema informa quantidade e permite abrir uma questão.
 5. Sistema exibe origem e classificação sem revelar o gabarito.
@@ -490,12 +496,12 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 
 #### UC-004 — Consultar gabarito comentado
 
-**Atores:** Estudante; Professor em contexto editorial autorizado.<br/>
+**Atores:** Estudante; Professor e Coordenador Administrador em contexto editorial autorizado.<br/>
 **Requisitos:** RF-005, RF-018.<br/>
 **Regras:** RN-006, RN-011.<br/>
 **Telas:** T05, T08, T14.<br/>
 **Gatilho:** Abrir feedback após prática individual, resultado de simulado ou revisão editorial.<br/>
-**Pré-condições:** Tentativa do titular concluída; ou papel Professor em revisão autorizada.
+**Pré-condições:** Tentativa do titular concluída; ou Professor/Coordenador Administrador em revisão autorizada.
 
 **Fluxo principal**
 
@@ -565,8 +571,8 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 
 1. Sistema recupera simulados encerrados do titular.
 2. Sistema apresenta histórico em ordem de encerramento decrescente.
-3. Sistema agrupa os itens pela área preservada em cada tentativa.
-4. Sistema calcula soma de acertos dividida pela soma de itens por área.
+3. Sistema agrupa os itens pela disciplina preservada em cada tentativa.
+4. Sistema calcula soma de acertos dividida pela soma de itens por disciplina.
 5. Sistema apresenta gráfico, contagens e tabela textual; permite abrir um resultado.
 
 **Alternativas e exceções**
@@ -609,35 +615,34 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 
 #### UC-008 — Manter e revisar gabaritos
 
-**Atores:** Administrador mantém rascunho; Professor revisa.<br/>
+**Atores:** Professor, Coordenador Administrador.<br/>
 **Requisitos:** RF-014.<br/>
 **Regras:** RN-001, RN-003, RN-010, RN-011, RN-012.<br/>
 **Telas:** T13, T14.<br/>
-**Gatilho:** Encaminhar ou abrir uma versão para revisão.<br/>
-**Pré-condições:** Questão em rascunho; perfil autorizado para a operação.
+**Gatilho:** Abrir Revisão pedagógica, aba Revisão de questões.<br/>
+**Pré-condições:** Conta autorizada e questão em rascunho de curso permitido.
 
 **Fluxo principal**
 
-1. Administrador prepara gabarito e comentário da versão.
-2. Professor acessa a revisão pedagógica.
-3. Professor confere enunciado, alternativas, gabarito, explicação e origem.
-4. Professor aprova a versão.
-5. Sistema registra revisor, instante e versão; libera elegibilidade para publicação por UC-010.
+1. Coordenador Administrador prepara o rascunho com gabarito e comentário.
+2. Professor ou Coordenador Administrador abre a revisão e confere a versão.
+3. Aprova a versão; sistema registra autoria, instante e versão revisada.
+4. Coordenador Administrador pode publicar pelo UC-010.
 
 **Alternativas e exceções**
 
-- A1 — Professor solicita ajustes: registrar observação e manter publicação bloqueada.
-- A2 — Explicação ausente: impedir aprovação.
-- A3 — Administrador sem papel Professor: impedir aprovação pedagógica.
-- A4 — Edição após aprovação: invalidar a revisão e exigir nova aprovação.
+- A1 — Solicitar ajustes: exigir observação e manter o rascunho sem aprovação.
+- A2 — Fonte ou explicação ausentes: recusar aprovação.
+- A3 — Curso fora do escopo ou perfil sem permissão: negar revisão.
+- A4 — Edição posterior: exigir nova revisão, sem modificar tentativas anteriores.
 
-**Pós-condições:** Revisão da versão rastreável, sem publicação automática.
+**Pós-condições:** Revisão da versão aprovada ou ajustes registrados; aprovação não publica automaticamente.
 
-**Cenário de verificação:** Usar Professor para aprovar Q010; usar Administrador para publicar; editar e observar nova revisão pendente.
+**Cenário de verificação:** Aprovar Q010 como Professor, publicar como Coordenador Administrador; aprovar Q110 com o perfil unificado; editar uma questão usada e confirmar preservação do resultado antigo.
 
 #### UC-009 — Consultar indicadores agregados
 
-**Atores:** Coordenador.<br/>
+**Atores:** Coordenador Administrador.<br/>
 **Requisitos:** RF-015.<br/>
 **Regras:** RN-005, RN-009, RN-012.<br/>
 **Telas:** T15.<br/>
@@ -647,8 +652,8 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 **Fluxo principal**
 
 1. Sistema verifica autorização e configuração do limiar.
-2. Coordenador define curso permitido e período.
-3. Sistema seleciona simulados encerrados e agrega itens por área.
+2. Coordenador Administrador define curso permitido e período.
+3. Sistema seleciona simulados encerrados e agrega itens por disciplina.
 4. Sistema suprime grupos abaixo do limiar.
 5. Sistema exibe taxas e contagens permitidas sem identificar estudantes.
 
@@ -665,16 +670,16 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 
 #### UC-010 — Administrar questões e versões
 
-**Atores:** Administrador.<br/>
+**Atores:** Coordenador Administrador.<br/>
 **Requisitos:** RF-013.<br/>
 **Regras:** RN-001, RN-002, RN-003, RN-010, RN-011, RN-012.<br/>
 **Telas:** T12, T13.<br/>
 **Gatilho:** Criar, editar, publicar ou arquivar uma questão.<br/>
-**Pré-condições:** Administrador autenticado e autorizado.
+**Pré-condições:** Coordenador Administrador autenticado e autorizado.
 
 **Fluxo principal**
 
-1. Administrador abre a gestão e cria ou seleciona um rascunho.
+1. Coordenador Administrador abre a gestão e cria ou seleciona um rascunho.
 2. Informa enunciado, alternativas, classificação, fonte e gabarito.
 3. Sistema grava a versão em rascunho e exige revisão de UC-008.
 4. Após aprovação, administrador solicita publicação.
@@ -692,44 +697,20 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 
 **Cenário de verificação:** Editar/publicar/arquivar uma questão e comparar o resultado de uma tentativa anterior.
 
-#### UC-011 — Moderar discussões
 
-**Atores:** Administrador.<br/>
-**Requisitos:** RF-012.<br/>
-**Regras:** RN-008, RN-012.<br/>
-**Telas:** T17.<br/>
-**Gatilho:** Solicitar ocultação de comentário.<br/>
-**Pré-condições:** Administrador autorizado; comentário existente.
-
-**Fluxo principal**
-
-1. Administrador consulta comentários e seu contexto.
-2. Informa justificativa conforme a política a aprovar.
-3. Solicita ocultação.
-4. Sistema oculta o comentário e registra ator, alvo, motivo e instante.
-
-**Alternativas e exceções**
-
-- A1 — Motivo em branco: recusar ocultação.
-- A2 — Comentário já oculto: não duplicar o evento lógico.
-- A3 — Leitor comum tenta acessar conteúdo oculto: negar.
-
-**Pós-condições:** Comentário invisível para leitores comuns, preservado no contexto administrativo.
-
-**Cenário de verificação:** Ocultar com motivo e voltar ao fórum como estudante; no protótipo, esse controle é apenas local.
 
 #### UC-012 — Administrar contas e papéis
 
-**Atores:** Administrador.<br/>
+**Atores:** Coordenador Administrador.<br/>
 **Requisitos:** RF-016.<br/>
 **Regras:** RN-009, RN-012.<br/>
 **Telas:** T16.<br/>
 **Gatilho:** Alterar situação ou papéis de uma conta existente.<br/>
-**Pré-condições:** Administrador ativo e autorizado; justificativa da concessão/revogação.
+**Pré-condições:** Coordenador Administrador ativo e autorizado; justificativa da concessão/revogação.
 
 **Fluxo principal**
 
-1. Administrador identifica a conta-alvo.
+1. Coordenador Administrador identifica a conta-alvo.
 2. Seleciona papéis e situação ativa/inativa.
 3. Informa justificativa e confirma.
 4. Sistema protege o último administrador ativo.
@@ -774,7 +755,7 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 
 #### UC-014 — Editar perfil próprio
 
-**Atores:** Todos os quatro perfis.<br/>
+**Atores:** Todos os três perfis.<br/>
 **Requisitos:** RF-019.<br/>
 **Regras:** RN-012.<br/>
 **Telas:** T11.<br/>
@@ -798,6 +779,37 @@ Os fluxos usam a arquitetura-alvo; cada verificação identifica o limite da sim
 
 **Cenário de verificação:** Alterar nome e verificar topo da tela; confirmar que e-mail e papéis não são editáveis neste fluxo.
 
+#### UC-015 — Acompanhar aluno e orientar por resultado
+
+**Atores:** Professor, Coordenador Administrador; Estudante recebe a orientação.<br/>
+**Requisitos:** RF-021.<br/>
+**Regras:** RN-005, RN-007, RN-009, RN-010, RN-012.<br/>
+**Telas:** T14, T18, T08, T09.<br/>
+**Gatilho:** Abrir o acompanhamento de alunos na Revisão pedagógica.<br/>
+**Pré-condições:** Conta autorizada e vínculo acadêmico do aluno no curso permitido.
+
+**Fluxo principal**
+
+1. Sistema mostra alunos dos cursos autorizados e resumo de simulados encerrados.
+2. Revisor filtra curso e seleciona um aluno.
+3. Sistema exibe histórico; revisor seleciona um simulado encerrado.
+4. Sistema apresenta acertos, erros, omissões, respostas e aproveitamento por disciplina.
+5. Revisor escreve uma orientação e solicita envio.
+6. Sistema valida escopo, titularidade da tentativa, estado e texto, salvando autor e data.
+7. Aluno consulta a orientação no resultado correspondente ou em Meu desempenho.
+
+**Alternativas e exceções**
+
+- A1 — Sem alunos ou simulados encerrados: mostrar estado vazio, sem formulário de envio.
+- A2 — Aluno de outro curso, tentativa de outro titular ou ainda ativa: negar consulta/envio.
+- A3 — Texto em branco ou acima de 1500 caracteres: informar erro e não gravar.
+- A4 — Falha de armazenamento: preservar os dados anteriores e não confirmar envio.
+- A5 — Preferência de curso do aluno alterada: manter vínculo acadêmico e escopo do professor.
+
+**Pós-condições:** Feedback ligado à tentativa, sem alteração da nota, acessível ao titular e aos revisores autorizados.
+
+**Cenário de verificação:** Professor acompanha Ana em ADS, envia orientação e o aluno a consulta; Coordenador Administrador repete o fluxo para Carla em Ciência da Computação; acessos indevidos e texto vazio são recusados. Todos os dados são fictícios e locais.
+
 ### 3.4 Regras de negócio
 
 As regras governam o produto proposto; não representam regras oficiais de cálculo do ENADE.
@@ -812,7 +824,7 @@ As regras governam o produto proposto; não representam regras oficiais de cálc
 
 #### RN-002 — Classificação do catálogo
 
-- **Descrição:** Cada versão publicada informa ano de origem, curso, área e componente (Formação Geral ou Componente Específico); filtros combinados selecionam a interseção desses valores.
+- **Descrição:** Cada versão publicada informa ano de origem, curso e disciplina (cadeira); filtros combinados selecionam a interseção desses valores.
 - **Justificativa:** Viabilizar organização indicada em F01 p. 4.
 - **Requisitos associados:** RF-003, RF-006, RF-013, RF-017.
 - **Exceções/limites:** Materiais aplicáveis a mais de um curso podem ter múltiplos vínculos, sem duplicar a mesma questão na tentativa.
@@ -844,10 +856,10 @@ As regras governam o produto proposto; não representam regras oficiais de cálc
 
 #### RN-006 — Momento de disponibilização do feedback
 
-- **Descrição:** Prática individual libera gabarito após registrar a resposta; simulado libera somente após encerramento. Discussões das questões do simulado ficam indisponíveis ao estudante durante a tentativa.
+- **Descrição:** Prática individual libera gabarito após registrar a resposta; simulado libera somente após encerramento. Discussões e orientações de tentativas anteriores com questões da tentativa ativa ficam indisponíveis ao estudante até seu encerramento.
 - **Justificativa:** Preservar o exercício antes de revelar soluções.
 - **Requisitos associados:** RF-004, RF-005, RF-011, RF-018.
-- **Exceções/limites:** Professor com permissão de revisão acessa comentário no contexto editorial; isso não concede leitura de resultados individuais de estudantes.
+- **Exceções/limites:** Revisores autorizados acessam gabaritos no contexto editorial e resultados encerrados no acompanhamento de alunos, conforme RN-009.
 - **Estado de validação:** Proposto — não validado com stakeholders.
 
 #### RN-007 — Prazo e imutabilidade do encerramento
@@ -858,21 +870,21 @@ As regras governam o produto proposto; não representam regras oficiais de cálc
 - **Exceções/limites:** Falha de rede não concede tempo adicional automático. Retentativa de envio é possível apenas enquanto houver prazo e não garante registro de envio atrasado.
 - **Estado de validação:** Proposto — não validado com stakeholders.
 
-#### RN-008 — Publicação e moderação de comentários
+#### RN-008 — Discussão por questão
 
-- **Descrição:** Somente contas autenticadas publicam texto não vazio em questões publicadas. Administrador pode ocultar conteúdo com motivo registrado conforme política de convivência ainda a aprovar.
-- **Justificativa:** Associar discussão ao contexto pedagógico e possibilitar revisão de moderação.
-- **Requisitos associados:** RF-011, RF-012.
-- **Exceções/limites:** Conteúdo oculto permanece disponível somente à revisão administrativa autorizada; política não definida impede alegar moderação plenamente especificada.
-- **Estado de validação:** Proposto — não validado com stakeholders.
+- **Descrição:** Contas autenticadas publicam texto não vazio em questões publicadas, fora de tentativa ativa que contenha o item. A função de moderação foi retirada na revisão 3.1.
+- **Justificativa:** Preservar a discussão pedagógica conforme o escopo atualizado.
+- **Requisitos associados:** RF-011.
+- **Exceções/limites:** Registros já ocultos na versão anterior permanecem preservados na migração; não existe nova ação de ocultação na interface.
+- **Estado de validação:** Retirada da moderação solicitada no feedback docente relatado pelo grupo em 27/11/2026.
 
-#### RN-009 — Titularidade e acesso a resultados
+#### RN-009 — Titularidade e escopo do acompanhamento
 
-- **Descrição:** Estudante consulta apenas seus dados individuais. Professor não recebe acesso individual por padrão. Coordenador acessa somente agregados de cursos autorizados, com supressão de grupos abaixo de limiar institucional aprovado.
-- **Justificativa:** Conciliar acompanhamento com restrição de exposição.
-- **Requisitos associados:** RF-009, RF-010, RF-015, RF-016.
-- **Exceções/limites:** Sem autorização ou limiar configurado, painel agregado permanece bloqueado. Exceções de acesso individual exigem nova aprovação documentada.
-- **Estado de validação:** Proposto — não validado com stakeholders.
+- **Descrição:** Estudante consulta seus resultados e feedbacks. Professor acompanha alunos com vínculo acadêmico em cursos autorizados. Coordenador Administrador utiliza a mesma revisão pedagógica, com cursos de sua autorização. Somente simulados encerrados podem receber orientação; o feedback não altera a nota.
+- **Justificativa:** Permitir acompanhamento individual conforme feedback docente, mantendo o vínculo entre aluno, curso e resultado.
+- **Requisitos associados:** RF-009, RF-010, RF-015, RF-016, RF-021.
+- **Exceções/limites:** Indicadores agregados continuam sujeitos a limiar institucional e supressão; a revisão individual é um fluxo próprio. Alterar curso de interesse não modifica vínculo acadêmico. No protótipo, os vínculos são fictícios e o perfil unificado cobre os três cursos; autorização de servidor ainda não existe.
+- **Estado de validação:** Escopo demonstrativo ajustado em 27/11/2026; política institucional de produção ainda depende de validação.
 
 #### RN-010 — Preservação de versões e tentativas
 
@@ -884,17 +896,17 @@ As regras governam o produto proposto; não representam regras oficiais de cálc
 
 #### RN-011 — Revisão pedagógica por versão
 
-- **Descrição:** Publicação de questão exige comentário e gabarito aprovados por professor autorizado, com identificação de revisor, data e versão. Alterar conteúdo após revisão exige nova aprovação.
+- **Descrição:** Publicação de questão exige comentário e gabarito aprovados por Professor ou Coordenador Administrador autorizado, com identificação de revisor, data e versão. Alterar conteúdo após revisão exige nova aprovação.
 - **Justificativa:** Reduzir risco de feedback incorreto e rastrear responsabilidade.
 - **Requisitos associados:** RF-005, RF-013, RF-014, RF-018.
-- **Exceções/limites:** Administrador somente revisa pedagogicamente se também possuir papel Professor; esse acúmulo precisa de concessão explícita.
+- **Exceções/limites:** Professor e Coordenador Administrador possuem revisão pedagógica; somente o perfil unificado publica e administra contas.
 - **Estado de validação:** Proposto — não validado com stakeholders.
 
 #### RN-012 — Contas e permissões
 
 - **Descrição:** Cadastro inicial concede somente papel Estudante. Apenas administrador gerencia papéis; não é permitido remover o último administrador ativo. Cada operação usa permissões vigentes. Perfil próprio não altera papel, senha, e-mail ou acesso institucional.
 - **Justificativa:** Evitar autopromoção e perda de administração.
-- **Requisitos associados:** RF-001, RF-002, RF-004, RF-011, RF-012, RF-013, RF-014, RF-015, RF-016, RF-019, RF-020.
+- **Requisitos associados:** RF-001, RF-002, RF-004, RF-011, RF-021, RF-013, RF-014, RF-015, RF-016, RF-019, RF-020.
 - **Exceções/limites:** Provisionamento do primeiro administrador ocorre por procedimento institucional futuro; acumular papéis requer autorização, não cadastro aberto.
 - **Estado de validação:** Proposto — não validado com stakeholders.
 
@@ -971,13 +983,13 @@ Metas herdadas da P1 para negociação e testes futuros. A verificação do prot
 #### RNF-007 — Auditabilidade
 
 - **Categoria:** Auditabilidade.
-- **Descrição:** Registrar mudanças em questões, gabaritos, permissões e moderação sem senhas ou conteúdo pessoal desnecessário.
+- **Descrição:** Registrar mudanças em questões, gabaritos, permissões e feedbacks de simulados sem senhas ou conteúdo pessoal desnecessário.
 - **Justificativa:** Permitir investigar alterações de N-008/N-012.
 - **Prioridade:** Should Have.
 - **Critério mensurável de verificação:** Meta proposta: cada operação administrativa concluída gera exatamente um evento lógico com ator, ação, alvo, versão e instante; acesso de estudante aos registros administrativos é negado. Prazo de retenção depende de RNF-012.
 - **Método de validação:** Inspeção de eventos e testes de repetição e autorização futuros.
 - **Estado de aprovação:** Proposto — não aprovado; não implementado e não medido.
-- **Requisitos relacionados:** RF-012, RF-013, RF-014, RF-016.
+- **Requisitos relacionados:** RF-021, RF-013, RF-014, RF-016.
 
 #### RNF-008 — Confiabilidade e recuperação
 
@@ -1062,11 +1074,13 @@ Metas herdadas da P1 para negociação e testes futuros. A verificação do prot
 |---|---|---|
 | Conta | ID, nome, e-mail, situação, papéis | E-mail único; cadastro sem privilégio; credencial protegida no produto |
 | Questão/versão | ID, versão, enunciado, alternativas, classificação, origem, situação | Publicada somente após revisão da mesma versão |
-| Revisão | Versão, professor, instante, decisão, observação | Alteração de conteúdo exige nova aprovação |
+| Revisão | Versão, revisor autorizado, instante, decisão, observação | Alteração de conteúdo exige nova aprovação |
 | Tentativa | ID, titular, configuração, início, prazo, estado, versões fixadas | Titularidade, prazo autoritativo e encerramento único |
 | Resposta | Tentativa, questão/versão, alternativa, instante de aceite | No máximo uma resposta final aceita por questão |
 | Resultado | Tentativa, acertos, erros, omissões, percentual | Soma das categorias igual ao total; cálculo reproduzível |
-| Comentário | ID, questão, autor, texto, instante, situação | Texto não vazio; ocultação não apaga o registro administrativo |
+| Comentário | ID, questão, autor, texto, instante, situação | Texto não vazio; vínculo obrigatório à questão |
+| Feedback de simulado | Aluno, tentativa encerrada, revisor, texto, instante | Vínculo de curso autorizado; não modifica a nota |
+| Vínculo acadêmico | Aluno e curso; cursos autorizados do professor | Separado do curso de interesse editável pelo aluno |
 | Evento administrativo | Ator, ação, alvo, versão, instante, justificativa | Um evento lógico por ação concluída |
 
 O modelo é lógico: tabelas, índices, transações, duração da retenção e procedimentos de anonimização serão definidos antes da operação real. No protótipo, a cópia das versões dentro de cada tentativa demonstra a preservação, sem comprovar integridade de banco ou concorrência distribuída.
@@ -1095,7 +1109,7 @@ Para a sessão futura: pedir que o participante encontre uma questão, faça um 
 
 - Representantes e coleta real de necessidades; aceite das prioridades e dos fluxos.
 - Adaptações de duração, acessibilidade e recuperação após perda de conexão.
-- Política de moderação e responsabilidades de revisão de conteúdo.
+- Responsabilidades de revisão de conteúdo e autorização institucional para acompanhamento de alunos.
 - Autorização de agregados, limiar de supressão e prevenção de inferência entre consultas.
 - Retenção, exclusão/anonimização e exposição do nome do revisor.
 - Stack, infraestrutura, segurança, disponibilidade e metas quantitativas de produção.
@@ -1103,3 +1117,10 @@ Para a sessão futura: pedir que o participante encontre uma questão, faça um 
 ### 4.4 Gerenciamento de mudanças
 
 Registrar mudança com motivo, fonte, IDs afetados e decisão. Atualizar SRS, matriz, UML, telas e verificação vinculadas na mesma evolução versionada. A conclusão de uma issue documental indica a entrega de seu artefato, não aprovação institucional do produto. O [planejamento da M2](../12-sprint2/planejamento-m2.md) mantém tarefas e evidências de encerramento.
+
+
+### 4.5 Revisão 3.1 — feedback docente relatado pelo grupo
+
+Em 27/11/2026, o grupo informou solicitações do professor e autorizou a revisão. Coordenador e Administrador foram unificados no papel **Coordenador Administrador**. Acompanhamento de alunos com feedback por simulado foi acrescentado (RF-021, UC-015, T18). Área passou a Disciplina (cadeira), Componente foi retirado e os cursos foram limitados aos três de tecnologia.
+
+**Retirados:** RF-012, UC-011 e T17 (moderação). Os IDs não são reutilizados: constam no histórico Git da versão 3.0. O recorte atual possui 20 RF ativos, 14 UC ativos, 12 RN, 14 RNF e 17 telas (T01–T16 e T18). Esta revisão é posterior à Sprint 2 e não altera retroativamente as datas das issues encerradas. O feedback informado não é um registro de entrevista nem aceite formal de todos os requisitos.

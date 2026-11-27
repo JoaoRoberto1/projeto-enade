@@ -1,6 +1,6 @@
 # Protótipo navegável e wireframes — P2
 
-**Trilha ENADE** é o nome de interface do Sistema de Apoio ao ENADE. O protótipo é web responsivo, com quatro perfis fictícios e dados locais.
+**Trilha ENADE** é o nome de interface do Sistema de Apoio ao ENADE. O protótipo é web responsivo, com três perfis fictícios (Estudante, Professor e Coordenador Administrador) e dados locais.
 
 - [Código e entrada local](../../prototipo/index.html)
 - [Wireframes e mapa de navegação](../../prototipo/wireframes.html)
@@ -16,8 +16,10 @@ Na raiz do repositório, executar `python -m http.server 8765 --directory protot
 2. Consultar o banco e praticar uma questão; confirmar resposta para ver o comentário.
 3. Abrir **Simulados**, configurar quantidade e duração, salvar respostas e finalizar.
 4. Consultar resultado, comentários e **Meu desempenho**.
-5. Sair e entrar como **Professor** para revisar o rascunho Q010; depois como **Administrador** para publicá-lo.
-6. Entrar como **Coordenador** e comparar o painel bloqueado com o exemplo fictício agregado.
+5. Entrar como **Professor** e abrir **Revisão pedagógica → Acompanhamento dos alunos**. Selecionar Ana ou Bruno, consultar o resultado por disciplina e enviar um feedback. Professor Lucas está vinculado a ADS.
+6. Voltar como **Estudante** para consultar a orientação em **Meu desempenho** ou no resultado do simulado.
+7. Entrar como **Coordenador Administrador**: a mesma revisão atende alunos dos três cursos, além da gestão de questões, contas e indicadores.
+8. Na aba **Revisão de questões**, Professor e Coordenador Administrador podem aprovar rascunhos. Somente o perfil unificado publica na gestão de questões.
 
 Para reiniciar, entrar em **Sobre este protótipo → Reiniciar demonstração**. A confirmação apaga somente dados desta demonstração no navegador. A senha demonstrativa das contas é `enade2026`; nenhuma senha é armazenada. Não usar dados pessoais reais.
 
@@ -40,10 +42,19 @@ As rotas usam fragmentos `#/...`. Simulado e resultado dependem do ID criado ao 
 | T11 | Meu perfil | `#/perfil` | UC-014 |
 | T12 | Gestão de questões | `#/administracao` | UC-010 |
 | T13 | Editar rascunho | `#/editar/Q010` | UC-008, UC-010 |
-| T14 | Revisão pedagógica | `#/revisao` | UC-008, UC-004 |
+| T14 | Revisão pedagógica (alunos e questões) | `#/revisao` | UC-008, UC-004, UC-015 |
 | T15 | Indicadores do curso | `#/indicadores` | UC-009 |
 | T16 | Contas e permissões | `#/usuarios` | UC-012 |
-| T17 | Moderação | `#/moderacao` | UC-011 |
+| T18 | Resultados e feedback do aluno | `#/acompanhamento/u-student` | UC-015 |
+
+## Revisão de 27/11/2026
+
+- Coordenador e Administrador foram unificados no perfil **Coordenador Administrador**; moderação, sua rota e T17 foram retiradas.
+- Curso contém somente Análise e Desenvolvimento de Sistemas, Ciência da Computação e Engenharia da Computação, no simulado e no perfil. Área foi renomeada para Disciplina; Componente foi removido.
+- Seis alunos fictícios têm duas tentativas encerradas cada. Há 27 questões publicadas e três rascunhos distribuídos entre os três cursos.
+- Professor consulta alunos do curso autorizado; Coordenador Administrador usa a mesma tela nos três cursos. O curso de interesse do aluno não modifica seu vínculo acadêmico demonstrativo.
+- Feedbacks são associados a uma tentativa encerrada e preservam autoria/data. Ficam disponíveis ao aluno sem alterar sua nota.
+- Dados locais da versão anterior são migrados: respostas e versões usadas nas tentativas permanecem; os papéis antigos viram o perfil unificado.
 
 ## Decisões visuais e estados
 

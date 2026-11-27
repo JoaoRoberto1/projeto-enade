@@ -1,8 +1,11 @@
 {
-  "data_contexto": "2026-11-19",
+  "data_contexto": "2026-11-27",
   "project_id": "appgprj_6afefc98d7388191b325539e0f537369",
-  "deployment_id": "appgdep_6aff003e3b8c8191ac8c27b214246cbc",
-  "source_commit": "80fd4d84d8e5278169056497f4888902f90f24ba",
+  "deployment_id": "appgdep_6b09c2a2dfb48191866f267fea5b9a4a",
+  "version_id": "appgprj_6afefc98d7388191b325539e0f537369~appgver_02581eb57cf88191b9d4adf9a07429d6",
+  "version_number": 2,
+  "source_commit": "29f61c25a841610f2f158cb3ed1fe8e233d84d06",
+  "deployment_updated_at": "2026-11-27T17:49:34.690408+00:00",
   "status": "succeeded",
   "url": "https://trilha-enade-p2-joao-vinicius.aloftwalrus8.chatgpt.site",
   "acesso": "publico",
@@ -10,5 +13,5 @@
   "access_revision": 2,
   "access_updated_at": "2026-11-19T14:22:45.832072+00:00",
   "github_p2": "https://github.com/JoaoRoberto1/projeto-enade/tree/feat/m2-srs-prototipo",
-  "observacao": "Acesso público por link autorizado pelo grupo e confirmado pelo Sites em 19/11/2026."
+  "observacao": "Revisão após feedback publicada em 27/11/2026: Coordenador Administrador, acompanhamento de alunos e feedbacks por simulado, três cursos de tecnologia e retirada da moderação. Acesso público preservado."
 }

@@ -12,6 +12,8 @@
 
 **Acesso ao protótipo:** público, liberado em 19/11/2026. Qualquer pessoa com o link pode abrir a demonstração e escolher um dos perfis fictícios na tela de entrada.
 
+**Revisão atual:** 27/11/2026, SRS 3.1 e ajustes após feedback docente. Os links permanecem os mesmos; esta revisão é posterior ao prazo original da atividade.
+
 ## Arquivos preparados
 
 - [SRS_P2_ENADE_v3.pdf](../../entregaveis/SRS_P2_ENADE_v3.pdf): especificação formal e os 14 casos de uso.

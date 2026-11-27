@@ -6,16 +6,14 @@ skinparam packageStyle rectangle
 skinparam defaultFontName SansSerif
 skinparam defaultFontSize 14
 skinparam actorStyle awesome
-title Sistema de Apoio ao ENADE — Casos de uso\nSRS 3.0 | P2 / M2 | 19/11/2026
+title Sistema de Apoio ao ENADE — Casos de uso\nSRS 3.1 | Revisão pós-feedback | 27/11/2026
 actor "Usuário" as Usuario <<abstrato>>
 actor Estudante
 actor Professor
-actor Coordenador
-actor Administrador
+actor "Coordenador Administrador" as Gestor
 Usuario <|-- Estudante
 Usuario <|-- Professor
-Usuario <|-- Coordenador
-Usuario <|-- Administrador
+Usuario <|-- Gestor
 rectangle "Sistema de Apoio ao ENADE" {
   usecase "UC-001\nAutenticar e encerrar sessão" as UC001
   usecase "UC-014\nEditar perfil próprio" as UC014
@@ -29,7 +27,7 @@ rectangle "Sistema de Apoio ao ENADE" {
   usecase "UC-008\nManter e revisar gabaritos" as UC008
   usecase "UC-009\nConsultar indicadores agregados" as UC009
   usecase "UC-010\nAdministrar questões" as UC010
-  usecase "UC-011\nModerar discussões" as UC011
+  usecase "UC-015\nAcompanhar aluno e registrar feedback" as UC015
   usecase "UC-012\nAdministrar contas e papéis" as UC012
 }
 Usuario -- UC001
@@ -45,18 +43,22 @@ Professor -- UC002
 Professor -- UC004
 Professor -- UC007
 Professor -- UC008
-Coordenador -- UC009
-Administrador -- UC008
-Administrador -- UC010
-Administrador -- UC011
-Administrador -- UC012
+Gestor -- UC009
+Gestor -- UC008
+Gestor -- UC004
+Gestor -- UC010
+Gestor -- UC015
+Professor -- UC015
+Estudante -- UC015
+Gestor -- UC012
 legend bottom
   Usuário abstrato reúne interações comuns; não é um novo papel de acesso.
-  Revisão pedagógica exige papel Professor; administrador mantém/publica rascunhos.
+  Professor e Coordenador Administrador revisam e orientam alunos dos cursos autorizados.
+  Coordenador Administrador também mantém questões, publica e gerencia contas.
   Autenticação é pré-condição dos fluxos restritos, sem <<include>> artificial.
   UC-005 abrange configuração, respostas, prazo, encerramento e correção objetiva.
   As associações representam permissões propostas, sujeitas à validação.
-  Fluxos principais, alternativas e exceções: SRS 3.0, seção 3.3 (UC-001 a UC-014).
-  Telas T01–T17 representam os quatro perfis em um protótipo demonstrativo.
+  Fluxos principais, alternativas e exceções: SRS 3.1, seção 3.3; UC-011 retirado, UC-015 acrescentado.
+  Telas T01–T16 e T18 representam os três perfis em um protótipo demonstrativo.
 endlegend
 @enduml
