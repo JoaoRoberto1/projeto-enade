@@ -1,5 +1,13 @@
 # Entregáveis complementares
 
+## Pitch final — Sprint 3 / M3
+
+- [Pitch_Final_ENADE_M3.pdf](Pitch_Final_ENADE_M3.pdf): 12 slides em formato 16:9, com links clicáveis, autores e capturas do protótipo atualizado. **Este é o PDF para enviar no AVA.**
+- [Roteiro_Apresentacao_ENADE_M3.pdf](Roteiro_Apresentacao_ENADE_M3.pdf): 10 páginas com falas sugeridas, divisão entre os integrantes, cliques da demonstração e respostas a perguntas prováveis. Material de estudo do grupo.
+- [Fontes e instruções](../docs/13-pitch-final/README.md) · [Milestone M3](https://github.com/JoaoRoberto1/projeto-enade/milestone/3).
+
+Planejamento: **9min20s**, sendo 4min40s para cada integrante. Confirmar a duração em ensaio. No AVA, anexar os slides e informar o [link da versão atual do repositório](https://github.com/JoaoRoberto1/projeto-enade/tree/feat/m2-srs-prototipo).
+
 ## Trabalho P2 — Sprint 2 / M2
 
 - [SRS_P2_ENADE_v3.pdf](SRS_P2_ENADE_v3.pdf): SRS 3.1 (27/11/2026), com introdução, descrição geral, requisitos detalhados e 14 casos de uso.

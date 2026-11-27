@@ -1,0 +1,20 @@
+{
+  "resultado": "PASS",
+  "navegador": "158.0.8127.89",
+  "slides": 12,
+  "images": [
+    {
+      "src": "assets/aluno-configurar.png",
+      "loaded": true
+    },
+    {
+      "src": "assets/aluno-resultado.png",
+      "loaded": true
+    },
+    {
+      "src": "assets/professor-feedback.png",
+      "loaded": true
+    }
+  ],
+  "overflow": []
+}

@@ -1,0 +1,32 @@
+{
+  "data_contexto": "2026-11-27",
+  "url": "https://trilha-enade-p2-joao-vinicius.aloftwalrus8.chatgpt.site",
+  "natureza": "Verificação automatizada do percurso do pitch em contexto isolado; não comprova ensaio humano nem tempo de apresentação.",
+  "verificacoes": [
+    {
+      "verificacao": "Protótipo público respondeu HTTP 200",
+      "resultado": "PASS"
+    },
+    {
+      "verificacao": "Configuração do roteiro seleciona Q002",
+      "resultado": "PASS"
+    },
+    {
+      "verificacao": "Encerramento com 1/1 acerto, comentário e resultado de 100%",
+      "resultado": "PASS"
+    },
+    {
+      "verificacao": "Professor consulta a mesma tentativa e registra feedback",
+      "resultado": "PASS"
+    },
+    {
+      "verificacao": "Estudante recebe a orientação em Meu desempenho",
+      "resultado": "PASS"
+    },
+    {
+      "verificacao": "Sem erros JavaScript no percurso",
+      "resultado": "PASS"
+    }
+  ],
+  "resultado": "PASS"
+}

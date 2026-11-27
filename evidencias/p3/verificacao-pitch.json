@@ -1,0 +1,240 @@
+{
+  "data_contexto": "2026-11-27",
+  "escopo": "Conferência técnica do material do pitch; tempos planejados, sem comprovar ensaio ou apresentação.",
+  "verificacoes": [
+    {
+      "verificacao": "Faixa prevista de 8 a 10 minutos",
+      "resultado": "PASS",
+      "detalhes": "560 segundos; planejamento, não ensaio"
+    },
+    {
+      "verificacao": "Divisão entre os dois integrantes",
+      "resultado": "PASS",
+      "detalhes": {
+        "João": 280,
+        "Vinicius": 280
+      }
+    },
+    {
+      "verificacao": "Sequência com 12 slides",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "PDF legível: Pitch_Final_ENADE_M3.pdf",
+      "resultado": "PASS",
+      "detalhes": {
+        "paginas": 12,
+        "sha256": "f4e0f2c213431026875d3a9b088dbda9fea2bd89c4bc369af0d17e50b080df62"
+      }
+    },
+    {
+      "verificacao": "PDF legível: Roteiro_Apresentacao_ENADE_M3.pdf",
+      "resultado": "PASS",
+      "detalhes": {
+        "paginas": 10,
+        "sha256": "3b9e1fd65d19fb438fda0ce3e496803e1dc28c903c961d3e2ea636120a4b9550"
+      }
+    },
+    {
+      "verificacao": "PDF dos slides com 12 páginas",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Todas as páginas em 16:9",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Roteiro com 10 páginas",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Nomes completos na capa",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Seis tópicos obrigatórios presentes",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Sprints e navegação por issues",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Perfis atuais e cursos de tecnologia",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Roteiro inclui falas, demonstração e perguntas",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Links do repositório e protótipo na capa e encerramento",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Links das issues e milestone no slide 9",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Relatório técnico: evidencias/p3/layout-pitch.json",
+      "resultado": "PASS",
+      "detalhes": "b3cd19f3b632910acfcb5330e12fe9bc44d8eeb27a0df1f115c456f0c49c4643"
+    },
+    {
+      "verificacao": "Relatório técnico: evidencias/p3/demo-pitch.json",
+      "resultado": "PASS",
+      "detalhes": "ebb948f0e6c0147f2621b5116ebe7e50e1372e1484ce7fa49cea9062506c104f"
+    },
+    {
+      "verificacao": "Contagem técnica citada no slide 10",
+      "resultado": "PASS",
+      "detalhes": {
+        "cenarios": 20,
+        "documentais": 33
+      }
+    },
+    {
+      "verificacao": "Resumo particular permanece ignorado",
+      "resultado": "PASS",
+      "detalhes": ""
+    },
+    {
+      "verificacao": "Referência confirmada: https://github.com/JoaoRoberto1/projeto-enade/tree/feat/m2-srs-prototipo",
+      "resultado": "PASS",
+      "detalhes": {
+        "url": "https://github.com/JoaoRoberto1/projeto-enade/tree/feat/m2-srs-prototipo",
+        "http": 200,
+        "verificado_por": "API GitHub: existência da referência",
+        "endpoint": "https://api.github.com/repos/JoaoRoberto1/projeto-enade/branches/feat%2Fm2-srs-prototipo",
+        "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+        "referencia": "feat/m2-srs-prototipo"
+      }
+    },
+    {
+      "verificacao": "Referência confirmada: https://trilha-enade-p2-joao-vinicius.aloftwalrus8.chatgpt.site",
+      "resultado": "PASS",
+      "detalhes": {
+        "url": "https://trilha-enade-p2-joao-vinicius.aloftwalrus8.chatgpt.site",
+        "http": 200,
+        "verificado_por": "HTTP direto",
+        "endpoint": "https://trilha-enade-p2-joao-vinicius.aloftwalrus8.chatgpt.site",
+        "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT"
+      }
+    },
+    {
+      "verificacao": "Referência confirmada: https://github.com/JoaoRoberto1/projeto-enade/issues/19",
+      "resultado": "PASS",
+      "detalhes": {
+        "url": "https://github.com/JoaoRoberto1/projeto-enade/issues/19",
+        "http": 200,
+        "verificado_por": "API GitHub: existência da referência",
+        "endpoint": "https://api.github.com/repos/JoaoRoberto1/projeto-enade/issues/19",
+        "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+        "referencia": "https://github.com/JoaoRoberto1/projeto-enade/issues/19"
+      }
+    },
+    {
+      "verificacao": "Referência confirmada: https://github.com/JoaoRoberto1/projeto-enade/issues/22",
+      "resultado": "PASS",
+      "detalhes": {
+        "url": "https://github.com/JoaoRoberto1/projeto-enade/issues/22",
+        "http": 200,
+        "verificado_por": "API GitHub: existência da referência",
+        "endpoint": "https://api.github.com/repos/JoaoRoberto1/projeto-enade/issues/22",
+        "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+        "referencia": "https://github.com/JoaoRoberto1/projeto-enade/issues/22"
+      }
+    },
+    {
+      "verificacao": "Referência confirmada: https://github.com/JoaoRoberto1/projeto-enade/milestone/3",
+      "resultado": "PASS",
+      "detalhes": {
+        "url": "https://github.com/JoaoRoberto1/projeto-enade/milestone/3",
+        "http": 200,
+        "verificado_por": "API GitHub: existência da referência",
+        "endpoint": "https://api.github.com/repos/JoaoRoberto1/projeto-enade/milestones/3",
+        "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+        "referencia": "https://github.com/JoaoRoberto1/projeto-enade/milestone/3"
+      }
+    },
+    {
+      "verificacao": "Referência confirmada: https://github.com/marcelobezerra-dotcom/requisitos-projeto-feira-livre-2026-01/blob/main/PITCH_TEMPLATE_GUIA.md",
+      "resultado": "PASS",
+      "detalhes": {
+        "url": "https://github.com/marcelobezerra-dotcom/requisitos-projeto-feira-livre-2026-01/blob/main/PITCH_TEMPLATE_GUIA.md",
+        "http": 200,
+        "verificado_por": "API GitHub: existência da referência",
+        "endpoint": "https://api.github.com/repos/marcelobezerra-dotcom/requisitos-projeto-feira-livre-2026-01/contents/PITCH_TEMPLATE_GUIA.md?ref=main",
+        "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+        "referencia": "https://github.com/marcelobezerra-dotcom/requisitos-projeto-feira-livre-2026-01/blob/main/PITCH_TEMPLATE_GUIA.md"
+      }
+    }
+  ],
+  "links": [
+    {
+      "url": "https://github.com/JoaoRoberto1/projeto-enade/tree/feat/m2-srs-prototipo",
+      "http": 200,
+      "verificado_por": "API GitHub: existência da referência",
+      "endpoint": "https://api.github.com/repos/JoaoRoberto1/projeto-enade/branches/feat%2Fm2-srs-prototipo",
+      "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+      "referencia": "feat/m2-srs-prototipo"
+    },
+    {
+      "url": "https://trilha-enade-p2-joao-vinicius.aloftwalrus8.chatgpt.site",
+      "http": 200,
+      "verificado_por": "HTTP direto",
+      "endpoint": "https://trilha-enade-p2-joao-vinicius.aloftwalrus8.chatgpt.site",
+      "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT"
+    },
+    {
+      "url": "https://github.com/JoaoRoberto1/projeto-enade/issues/19",
+      "http": 200,
+      "verificado_por": "API GitHub: existência da referência",
+      "endpoint": "https://api.github.com/repos/JoaoRoberto1/projeto-enade/issues/19",
+      "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+      "referencia": "https://github.com/JoaoRoberto1/projeto-enade/issues/19"
+    },
+    {
+      "url": "https://github.com/JoaoRoberto1/projeto-enade/issues/22",
+      "http": 200,
+      "verificado_por": "API GitHub: existência da referência",
+      "endpoint": "https://api.github.com/repos/JoaoRoberto1/projeto-enade/issues/22",
+      "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+      "referencia": "https://github.com/JoaoRoberto1/projeto-enade/issues/22"
+    },
+    {
+      "url": "https://github.com/JoaoRoberto1/projeto-enade/milestone/3",
+      "http": 200,
+      "verificado_por": "API GitHub: existência da referência",
+      "endpoint": "https://api.github.com/repos/JoaoRoberto1/projeto-enade/milestones/3",
+      "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+      "referencia": "https://github.com/JoaoRoberto1/projeto-enade/milestone/3"
+    },
+    {
+      "url": "https://github.com/marcelobezerra-dotcom/requisitos-projeto-feira-livre-2026-01/blob/main/PITCH_TEMPLATE_GUIA.md",
+      "http": 200,
+      "verificado_por": "API GitHub: existência da referência",
+      "endpoint": "https://api.github.com/repos/marcelobezerra-dotcom/requisitos-projeto-feira-livre-2026-01/contents/PITCH_TEMPLATE_GUIA.md?ref=main",
+      "data_servidor": "Fri, 27 Nov 2026 18:24:15 GMT",
+      "referencia": "https://github.com/marcelobezerra-dotcom/requisitos-projeto-feira-livre-2026-01/blob/main/PITCH_TEMPLATE_GUIA.md"
+    }
+  ],
+  "metodo_links": "O protótipo foi acessado diretamente. Referências GitHub confirmadas pela API; o acesso HTTP direto ao HTML do GitHub apresentou erro 504 neste ambiente.",
+  "segundos_planejados": 560,
+  "divisao_segundos": {
+    "João": 280,
+    "Vinicius": 280
+  },
+  "resultado": "PASS"
+}

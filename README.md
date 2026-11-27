@@ -1,6 +1,23 @@
 # Sistema de Apoio ao ENADE
 
-## Entrega atual — P2 / M2
+## Entrega atual — Pitch final / M3
+
+**João Roberto de Oliveira Felix e Vinicius Lisboa de Albuquerque** · Unifor · Requisitos e Modelagem de Sistemas.
+
+**Sprint 3:** 23/11 a 29/11/2026. Pitch de **8 a 10 minutos**, com planejamento de **9min20s**. Os slides apresentam problema, público, solução, funcionalidades, demonstração, benefícios e evolução por sprint.
+
+| Material | Acesso |
+|---|---|
+| Slides para apresentar e enviar no AVA | [Pitch_Final_ENADE_M3.pdf](entregaveis/Pitch_Final_ENADE_M3.pdf) · 12 slides |
+| Falas, cliques e perguntas para o grupo | [Roteiro_Apresentacao_ENADE_M3.pdf](entregaveis/Roteiro_Apresentacao_ENADE_M3.pdf) · 10 páginas |
+| Protótipo público | [Abrir Trilha ENADE](https://trilha-enade-p2-joao-vinicius.aloftwalrus8.chatgpt.site) |
+| Fontes editáveis e orientações | [Pitch M3](docs/13-pitch-final/README.md) |
+| Evolução e tarefas | [Registro da Sprint 3](docs/13-pitch-final/sprint3.md) · [Milestone M3](https://github.com/JoaoRoberto1/projeto-enade/milestone/3) |
+| Conferência do material | [Evidências P3](evidencias/p3/README.md) |
+
+**No AVA:** anexar os slides em PDF e informar o [link desta versão do repositório](https://github.com/JoaoRoberto1/projeto-enade/tree/feat/m2-srs-prototipo). O roteiro é apoio do grupo. Ensaio, apresentação e submissão são acompanhados na [issue #25](https://github.com/JoaoRoberto1/projeto-enade/issues/25) e dependem de execução real.
+
+## Entrega anterior — P2 / M2
 
 **João Roberto de Oliveira Felix e Vinicius Lisboa de Albuquerque** · Requisitos e Modelagem de Sistemas · Unifor.<br/>
 **Sprint 2:** 02/11 a 22/11/2026. **Prazo no AVA:** 23/11/2026 às 00h00, America/Sao_Paulo.
