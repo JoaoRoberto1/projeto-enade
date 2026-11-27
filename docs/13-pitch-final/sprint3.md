@@ -19,7 +19,7 @@
 | [#24 · M3-03](https://github.com/JoaoRoberto1/projeto-enade/issues/24) | Conferir o pacote e os links | [Relatório de conferência](../../evidencias/p3/verificacao-pitch.json), percurso demonstrativo e publicação na branch. |
 | [#25 · M3-04](https://github.com/JoaoRoberto1/projeto-enade/issues/25) | Ensaiar, apresentar e entregar no AVA | Execução real pelos integrantes; não encerrar por geração automática dos arquivos. |
 
-As três tarefas técnicas são encerradas depois da conferência e da publicação do pacote. O estado consultado no GitHub fica em [estado-m3.json](../../evidencias/github/estado-m3.json). A M3 continua aberta enquanto houver trabalho pendente.
+O pacote foi publicado no [commit ded0a0f](https://github.com/JoaoRoberto1/projeto-enade/commit/ded0a0f). As três tarefas técnicas **#22, #23 e #24 foram encerradas em 27/11/2026**, após a conferência e publicação. A **#25 permanece aberta** para execução pelo grupo. O estado confirmado pelo GitHub fica em [estado-m3.json](../../evidencias/github/estado-m3.json). A M3 continua aberta enquanto houver trabalho pendente.
 
 ## Critérios atendidos pelo material
 

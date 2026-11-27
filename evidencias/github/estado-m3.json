@@ -68,6 +68,48 @@
       "endpoint": "/repos/JoaoRoberto1/projeto-enade/issues?state=all&per_page=100&page=1",
       "http": 200,
       "data_servidor": "Fri, 27 Nov 2026 18:13:32 GMT"
+    },
+    {
+      "metodo": "GET",
+      "endpoint": "/repos/JoaoRoberto1/projeto-enade/milestones?state=all&per_page=100&page=1",
+      "http": 200,
+      "data_servidor": "Fri, 27 Nov 2026 18:24:54 GMT"
+    },
+    {
+      "metodo": "GET",
+      "endpoint": "/repos/JoaoRoberto1/projeto-enade/issues?state=all&per_page=100&page=1",
+      "http": 200,
+      "data_servidor": "Fri, 27 Nov 2026 18:24:55 GMT"
+    },
+    {
+      "metodo": "GET",
+      "endpoint": "/repos/JoaoRoberto1/projeto-enade/branches/feat%2Fm2-srs-prototipo",
+      "http": 200,
+      "data_servidor": "Fri, 27 Nov 2026 18:24:55 GMT"
+    },
+    {
+      "metodo": "PATCH",
+      "endpoint": "/repos/JoaoRoberto1/projeto-enade/issues/22",
+      "http": 200,
+      "data_servidor": "Fri, 27 Nov 2026 18:24:57 GMT"
+    },
+    {
+      "metodo": "PATCH",
+      "endpoint": "/repos/JoaoRoberto1/projeto-enade/issues/23",
+      "http": 200,
+      "data_servidor": "Fri, 27 Nov 2026 18:24:58 GMT"
+    },
+    {
+      "metodo": "PATCH",
+      "endpoint": "/repos/JoaoRoberto1/projeto-enade/issues/24",
+      "http": 200,
+      "data_servidor": "Fri, 27 Nov 2026 18:24:59 GMT"
+    },
+    {
+      "metodo": "GET",
+      "endpoint": "/repos/JoaoRoberto1/projeto-enade/issues?state=all&per_page=100&page=1",
+      "http": 200,
+      "data_servidor": "Fri, 27 Nov 2026 18:25:00 GMT"
     }
   ],
   "milestone": {
@@ -91,25 +133,25 @@
       "number": 24,
       "title": "M3-03 — Conferir o pacote do pitch e os links da entrega",
       "html_url": "https://github.com/JoaoRoberto1/projeto-enade/issues/24",
-      "state": "open",
+      "state": "closed",
       "created_at": "2026-11-27T18:11:21Z",
-      "closed_at": null
+      "closed_at": "2026-11-27T18:24:58Z"
     },
     {
       "number": 23,
       "title": "M3-02 — Preparar slides e roteiro do pitch final",
       "html_url": "https://github.com/JoaoRoberto1/projeto-enade/issues/23",
-      "state": "open",
+      "state": "closed",
       "created_at": "2026-11-27T18:11:20Z",
-      "closed_at": null
+      "closed_at": "2026-11-27T18:24:57Z"
     },
     {
       "number": 22,
       "title": "M3-01 — Consolidar ajustes após feedback docente",
       "html_url": "https://github.com/JoaoRoberto1/projeto-enade/issues/22",
-      "state": "open",
+      "state": "closed",
       "created_at": "2026-11-27T18:11:19Z",
-      "closed_at": null
+      "closed_at": "2026-11-27T18:24:56Z"
     }
   ],
   "sprints": [
@@ -265,25 +307,26 @@
         {
           "number": 24,
           "title": "M3-03 — Conferir o pacote do pitch e os links da entrega",
-          "state": "open",
+          "state": "closed",
           "html_url": "https://github.com/JoaoRoberto1/projeto-enade/issues/24"
         },
         {
           "number": 23,
           "title": "M3-02 — Preparar slides e roteiro do pitch final",
-          "state": "open",
+          "state": "closed",
           "html_url": "https://github.com/JoaoRoberto1/projeto-enade/issues/23"
         },
         {
           "number": 22,
           "title": "M3-01 — Consolidar ajustes após feedback docente",
-          "state": "open",
+          "state": "closed",
           "html_url": "https://github.com/JoaoRoberto1/projeto-enade/issues/22"
         }
       ],
-      "abertas": 4,
-      "fechadas": 0
+      "abertas": 1,
+      "fechadas": 3
     }
   ],
-  "observacao": "Contagens calculadas pelos estados individuais das issues. Datas registram operações reais. M3-04 permanece aberta até execução real; histórico M1/M2 preservado."
+  "observacao": "Contagens calculadas pelos estados individuais das issues. Datas registram operações reais. M3-04 permanece aberta até execução real; histórico M1/M2 preservado.",
+  "commit_entrega": "ded0a0f1cf45e54a5702227b9bde7e9ee8110550"
 }
